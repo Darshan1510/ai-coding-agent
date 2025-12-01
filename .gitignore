@@ -1,0 +1,63 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+.virtualenv
+
+# Environment variable files
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Project-specific
+calculator/__pycache__/
+calculator/pkg/__pycache__/
+functions/__pycache__/
